@@ -41,6 +41,16 @@ The system is deployed as a 5-page Streamlit web application providing:
 
 Screenshots and a walkthrough of the app are included in the full project report (see `docs/NILM_KASIT_v3_Final.pdf`).
 
+## Limitations
+
+- **One unseen house.** Evaluation used a single held-out house (REFIT House 20, leave-one-house-out), so results may not carry over to other households.
+- **Four appliances only.** The microwave was dropped because its best F1 was 0.40.
+- **Uneven performance.** F1 on the ON class is 0.784 for the kettle, 0.726 for the dishwasher, 0.688 for the fridge and 0.577 for the washing machine. Washing-machine estimates are the least reliable.
+- **The fridge model over-detects.** It has high recall (0.933) but lower precision (0.545), so it reports more ON periods than there are.
+- **The dishwasher model learned mostly from one house** (House 5).
+- **UK data at 1-minute resolution.** The models use REFIT (UK homes) resampled to 1 minute. Behaviour on other countries, appliances or sampling rates is untested.
+- **Demo, not production.** The Streamlit app is a demo, not a production monitoring system.
+
 ## What I'd Improve
 
 - The microwave was trained extensively but capped at F1=0.40 (DilatedCNN + Focal Loss at 8-second resolution) and was excluded from the final lineup — with more time, a higher-resolution approach or appliance-specific architecture search could push this further
