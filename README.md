@@ -79,7 +79,8 @@ More screenshots and a walkthrough of the app are in the [full project report](d
 
 ## Repository Structure
 ├── code/           # Model training notebooks (kettle, fridge, washing machine, dishwasher)
-├── app/            # Streamlit deployment app
+├── app/            # Streamlit app (app.py, models.py, database.py, analytics.py)
+├── models/         # Trained PyTorch weights, one per appliance
 ├── docs/           # Full project report (PDF)
 └── README.md
 
@@ -87,7 +88,7 @@ More screenshots and a walkthrough of the app are in the [full project report](d
 1. Clone the repo: `git clone https://github.com/hamzehborini/NILM-Energy-Disaggregation.git`
 2. Install dependencies: `pip install -r requirements.txt`
 3. To explore model training: open notebooks in `code/` via Jupyter or Colab
-4. To run the app: `cd app && streamlit run app.py`
+4. To run the app from the repo root: `streamlit run app/app.py`, then click **Load Models** and **Demo Data**
 ## Acknowledgements
 Originally developed as a graduation project supervised by Dr. Ruba Obiedat, King Abdullah II School of Information Technology, University of Jordan, using the REFIT dataset (Murray et al., 2017).
 

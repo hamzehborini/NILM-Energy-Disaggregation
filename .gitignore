@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+nilm_analytics.db
+nilm_report.pdf
