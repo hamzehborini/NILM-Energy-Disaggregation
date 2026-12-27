@@ -29,6 +29,19 @@ Development proceeded through three phases:
 
 Framework: PyTorch 2.6, trained on Google Colab.
 
+## Screenshots
+
+From a 72-hour test on House 20, which was held out of training.
+
+**Disaggregation results**
+![Disaggregation results: energy per appliance](docs/screenshots/disaggregation-results.jpg)
+
+**Analytics dashboard**
+![Analytics dashboard: appliance energy ranking](docs/screenshots/analytics-dashboard.jpg)
+
+**Bill estimator (Jordan EMRC tariff)**
+![Bill estimator: monthly bill by appliance](docs/screenshots/bill-estimator.jpg)
+
 ## Demo
 
 The system is deployed as a 5-page Streamlit web application providing:
@@ -39,7 +52,7 @@ The system is deployed as a 5-page Streamlit web application providing:
 - Energy forecasting
 - A savings simulator
 
-Screenshots and a walkthrough of the app are included in the full project report (see `docs/NILM_KASIT_v3_Final.pdf`).
+More screenshots and a walkthrough of the app are in the [full project report](docs/NILM_KASIT_v3_Final.pdf).
 
 ## Limitations
 
